@@ -1,0 +1,93 @@
+.dashboardContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.pageHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.pageTitle {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.25rem;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+    margin-bottom: 0.5rem;
+}
+
+.welcomeMsg {
+    color: var(--ink-muted);
+    font-size: 1.1rem;
+}
+
+.userName {
+    color: var(--accent);
+    font-weight: 600;
+    border-bottom: 2px solid var(--accent-warm);
+}
+
+.quickActionBtn {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+    box-shadow: 0 4px 12px rgba(26, 26, 46, 0.2);
+}
+
+.quickActionBtn:hover {
+    background: #2a2a4a;
+    transform: translateY(-1px);
+}
+
+.kpiGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.mainContentGrid {
+    display: grid;
+    grid-template-columns: 7fr 3.5fr;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.leftColumn {
+    min-width: 0;
+}
+
+.rightColumn {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+@media (max-width: 1200px) {
+    .kpiGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+    .mainContentGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .kpiGrid {
+        grid-template-columns: 1fr;
+    }
+}

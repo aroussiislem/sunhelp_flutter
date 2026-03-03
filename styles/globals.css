@@ -1,0 +1,44 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --ink: #0e0e0e;
+  --ink-muted: #6b6b6b;
+  --ink-faint: #c4c4c4;
+  --surface: #f8f6f2;
+  --surface-alt: #ffffff;
+  --accent: #1a1a2e;
+  --accent-soft: rgba(26, 26, 46, 0.05);
+  --accent-warm: #c8a96e;
+  --accent-green: #52b788;
+  --red: #c0392b;
+  --border: #e8e3db;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+html,
+body {
+  height: 100%;
+  font-family: 'DM Sans', sans-serif;
+  background: var(--surface);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}

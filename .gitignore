@@ -1,0 +1,7 @@
+node_modules/
+.next/
+# .env (Retiré pour permettre l'envoi au superviseur)
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
